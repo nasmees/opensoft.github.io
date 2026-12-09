@@ -906,9 +906,6 @@
             
         }
         
-        // Initialize when DOM is ready
-        initializeInteractions();
-        
         // Add page loader to body if not exists
         if (!document.querySelector('.page-loader')) {
             const loader = document.createElement('div');
@@ -921,6 +918,9 @@
             `;
             document.body.appendChild(loader);
         }
+        
+        // Initialize when DOM is ready
+        initializeInteractions();
         
         // Performance Optimizations
         
