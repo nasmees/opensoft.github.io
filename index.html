@@ -169,7 +169,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=2.1">
+    <link rel="stylesheet" href="style.css?v=2.7">
 </head>
 <body>
     <!-- Skip to main content for screen readers -->
@@ -188,10 +188,10 @@
             <nav id="main-nav">
                 <ul>
                     <li><a href="#services">บริการของเรา</a></li>
-                    <li><a href="about.html">เกี่ยวกับเรา</a></li>
-                    <li><a href="#expertise">ความเชี่ยวชาญ</a></li>
                     <li><a href="#portfolio">ผลงาน</a></li>
+                    <li><a href="expertise.html">ความเชี่ยวชาญ</a></li>
                     <li><a href="pricing.html">เรทราคา</a></li>
+                    <li><a href="about.html">เกี่ยวกับเรา</a></li>
                     <li><a href="#contact" class="btn btn-secondary">ติดต่อเรา</a></li>
                 </ul>
             </nav>
@@ -200,12 +200,96 @@
 
     <main id="main" role="main">
         <section id="home" class="hero" role="banner" aria-labelledby="hero-heading">
-            <div class="container">
-                <h1 id="hero-heading">ขับเคลื่อนธุรกิจสู่ยุคดิจิทัลด้วย IT Solution ระดับมืออาชีพ</h1>
-                <p>เราให้บริการไอทีโซลูชั่นครบวงจร ตั้งแต่ฮาร์ดแวร์ ซอฟต์แวร์ ไปจนถึง IT Outsource เพื่อเสริมศักยภาพให้ธุรกิจของคุณเติบโตอย่างยั่งยืน</p>
-                <div class="hero-buttons" role="group" aria-label="หน้าหลักการกระทำ">
-                    <a href="#contact" class="btn btn-primary" aria-label="รับคำปรึกษาฟรีจาก OpenSoft">รับคำปรึกษาฟรี</a>
-                    <a href="#services" class="btn btn-secondary" aria-label="ดูบริการทั้งหมดของ OpenSoft">ดูบริการทั้งหมด</a>
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h1 id="hero-heading">ขับเคลื่อนธุรกิจสู่ยุคดิจิทัลด้วย IT Solution ระดับมืออาชีพ</h1>
+                    <p>เราให้บริการไอทีโซลูชั่นครบวงจร ตั้งแต่ฮาร์ดแวร์ ซอฟต์แวร์ ไปจนถึง IT Outsource เพื่อเสริมศักยภาพให้ธุรกิจของคุณเติบโตอย่างยั่งยืน</p>
+                    <div class="hero-buttons" role="group" aria-label="หน้าหลักการกระทำ">
+                        <a href="#contact" class="btn btn-primary" aria-label="รับคำปรึกษาฟรีจาก OpenSoft">รับคำปรึกษาฟรี</a>
+                        <a href="#services" class="btn btn-secondary" aria-label="ดูบริการทั้งหมดของ OpenSoft">ดูบริการทั้งหมด</a>
+                    </div>
+                    <ul class="hero-trust" aria-label="จุดเด่นของเรา">
+                        <li><i class="fas fa-calendar-check" aria-hidden="true"></i> ก่อตั้ง 2558</li>
+                        <li><i class="fas fa-map-marker-alt" aria-hidden="true"></i> ทีมงานในพื้นที่ 3 จังหวัด</li>
+                        <li><i class="fas fa-rocket" aria-hidden="true"></i> ผลงาน 7+ โปรเจกต์</li>
+                        <li><i class="fas fa-briefcase" aria-hidden="true"></i> ทีมเคยปฏิบัติงานที่ IBM Malaysia 6 ปี &amp; Dell 7+ ปี</li>
+                    </ul>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="mockup-window">
+                        <div class="mockup-bar">
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-url">ofsgo.com — Open Fund System</span>
+                        </div>
+                        <div class="mockup-body">
+                            <div class="mockup-side">
+                                <span class="mockup-side-item active"></span>
+                                <span class="mockup-side-item"></span>
+                                <span class="mockup-side-item"></span>
+                                <span class="mockup-side-item"></span>
+                            </div>
+                            <div class="mockup-main">
+                                <div class="mockup-stats">
+                                    <div class="mockup-stat"><small>สมาชิก</small><strong>1,248</strong></div>
+                                    <div class="mockup-stat"><small>ยอดฝากเดือนนี้</small><strong>฿ 2.4M</strong></div>
+                                    <div class="mockup-stat"><small>สินเชื่อค้างชำระ</small><strong>36</strong></div>
+                                </div>
+                                <div class="mockup-chart">
+                                    <span style="height: 35%"></span>
+                                    <span style="height: 55%"></span>
+                                    <span style="height: 45%"></span>
+                                    <span style="height: 70%"></span>
+                                    <span style="height: 60%"></span>
+                                    <span style="height: 85%"></span>
+                                    <span style="height: 75%"></span>
+                                </div>
+                                <div class="mockup-table">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-chip hero-chip-1"><i class="fas fa-shield-alt"></i> Maker-Checker</div>
+                    <div class="hero-chip hero-chip-2"><i class="fas fa-mobile-alt"></i> Mobile WebApp</div>
+                    <div class="hero-chip hero-chip-3"><i class="fas fa-palette"></i> White-label</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="hero-network" aria-labelledby="network-heading">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <h2 id="network-heading" class="section-title">โครงสร้างพื้นฐานเครือข่ายที่แข็งแกร่ง</h2>
+                    <p>ออกแบบ ติดตั้ง และตั้งค่าระบบเครือข่ายครบวงจร — Router, Switch, Access Point, Hotspot Login และระบบสำรองข้อมูล พร้อมผังระบบ As-Built และ Backup Configuration ส่งมอบทุกงาน</p>
+                    <div class="hero-buttons" role="group" aria-label="ดูบริการเครือข่าย">
+                        <a href="pricing.html" class="btn btn-light" aria-label="ดูเรทราคาบริการเครือข่าย">ดูเรทราคา</a>
+                        <a href="#contact" class="btn btn-ghost" aria-label="ปรึกษาเรื่องระบบเครือข่าย">ปรึกษาเรา</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="mockup-network">
+                        <div class="mockup-bar">
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-dot"></span>
+                            <span class="mockup-url">network-topology — โครงสร้างพื้นฐานเครือข่าย</span>
+                        </div>
+                        <div class="net-diagram">
+                            <div class="net-node net-internet"><i class="fas fa-cloud"></i> Internet</div>
+                            <div class="net-link"></div>
+                            <div class="net-node net-router"><i class="fas fa-router"></i> Router</div>
+                            <div class="net-link"></div>
+                            <div class="net-node net-switch"><i class="fas fa-network-wired"></i> Switch</div>
+                            <div class="net-bus"></div>
+                            <div class="net-row">
+                                <div class="net-node net-small"><i class="fas fa-wifi"></i> AP-1</div>
+                                <div class="net-node net-small"><i class="fas fa-server"></i> Server</div>
+                                <div class="net-node net-small"><i class="fas fa-desktop"></i> PC</div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -271,18 +355,31 @@
         <section id="expertise" class="bg-gray">
             <div class="container">
                 <h2 class="section-title" style="text-align: center;">ประสบการณ์และความเชี่ยวชาญเฉพาะทาง (Our Expertise)</h2>
-                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">OpenSoft I.T. Solution มีความภาคภูมิใจในประสบการณ์การทำงานร่วมกับองค์กรสำคัญในพื้นที่ 3 จังหวัดชายแดนภาคใต้และพื้นที่ใกล้เคียง ซึ่งทำให้เราเข้าใจบริบทและความต้องการเฉพาะของหน่วยงานในภูมิภาคได้อย่างลึกซึ้ง:</p>
+                <p class="section-subtitle" style="text-align: center; margin-left: auto; margin-right: auto;">OpenSoft I.T. Solution มีความภาคภูมิใจในประสบการณ์การทำงานร่วมกับองค์กรสำคัญในพื้นที่ 3 จังหวัดชายแดนภาคใต้ — สะสมจากผลงานจริงกว่า 7 โปรเจกต์ที่ส่งมอบและดูแลใช้งานจริง:</p>
                 <div class="expertise-grid">
                     <div class="expertise-card">
-                        <div class="icon"><i class="fas fa-university"></i></div>
-                        <h3>สถาบันการศึกษา</h3>
-                        <p>ให้คำปรึกษาและวางระบบด้านไอทีแก่มหาวิทยาลัยและโรงเรียนต่างๆ ในพื้นที่ 3 จังหวัดชายแดนภาคใต้ (นราธิวาส ปัตตานี และยะลา) เพื่อสนับสนุนการเรียนการสอนและระบบบริหารจัดการข้อมูลของสถานศึกษา</p>
+                        <div class="icon"><i class="fas fa-piggy-bank"></i></div>
+                        <h3>ระบบการเงินชุมชนและองค์กร</h3>
+                        <p>พัฒนาระบบบริหารจัดการกองทุน สหกรณ์ และทรัพยากรบุคคลครบวงจร — สมาชิก บัญชีหุ้น สินเชื่อ Maker-Checker และ White-label เต็มรูปแบบ (OFSGO, MontiHR)</p>
                     </div>
                     <div class="expertise-card">
-                        <div class="icon"><i class="fas fa-mosque"></i></div>
-                        <h3>ภาคการเงินอิสลาม</h3>
-                        <p>ให้คำปรึกษาด้านระบบเทคโนโลยีสารสนเทศและการจัดการข้อมูลให้กับสหกรณ์อิสลามชั้นนำ 3 แห่ง เพื่อให้การดำเนินงานเป็นไปอย่างมีประสิทธิภาพและสอดคล้องกับหลักการศาสนา</p>
+                        <div class="icon"><i class="fas fa-university"></i></div>
+                        <h3>ระบบการศึกษาและรับสมัคร</h3>
+                        <p>ระบบรับสมัครนักศึกษาหลายคณะ/สาขา ระบบเรียนรู้ออนไลน์ และแพลตฟอร์มการเรียนรู้สำหรับหน่วยงานภาครัฐและสถาบันการศึกษา (ม.ฟาฏอนี, อัลบะยาน, อบจ.ปัตตานี)</p>
                     </div>
+                    <div class="expertise-card">
+                        <div class="icon"><i class="fas fa-hands-helping"></i></div>
+                        <h3>ระบบจัดการวิกฤตและช่วยเหลือ</h3>
+                        <p>ระบบประสานงานเหตุการณ์ อาสาสมัคร และจุดเกิดเหตุแบบเรียลไทม์ รองรับทั้งงานภัยพิบัติ/น้ำท่วมและงานบรรเทาทั่วไป ในรูปแบบ Self-hosted (Dlite)</p>
+                    </div>
+                    <div class="expertise-card">
+                        <div class="icon"><i class="fas fa-code"></i></div>
+                        <h3>Custom Web Application</h3>
+                        <p>พัฒนาเว็บแอปพลิเคชันเฉพาะทางตามความต้องการองค์กร ด้วยสถาปัตยกรรม MVC ที่ปลอดภัย (RBAC, CSRF, Audit Log) และติดตั้งบนเซิร์ฟเวอร์ของลูกค้าเองได้ (Fatoni Green)</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 2.5rem;">
+                    <a href="expertise.html" class="btn btn-secondary">ดูรายละเอียดความเชี่ยวชาญทั้งหมด <i class="fas fa-arrow-right"></i></a>
                 </div>
             </div>
         </section>
@@ -442,10 +539,10 @@
                     <h4>ลิงก์ด่วน</h4>
                     <ul>
                         <li><a href="#services">บริการของเรา</a></li>
-                        <li><a href="about.html">เกี่ยวกับเรา</a></li>
-                        <li><a href="#expertise">ความเชี่ยวชาญ</a></li>
                         <li><a href="#portfolio">ผลงานของเรา</a></li>
+                        <li><a href="expertise.html">ความเชี่ยวชาญ</a></li>
                         <li><a href="pricing.html">เรทราคา</a></li>
+                        <li><a href="about.html">เกี่ยวกับเรา</a></li>
                     </ul>
                 </div>
                 <div class="footer-col">
