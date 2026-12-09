@@ -1929,6 +1929,8 @@ section {
 .expertise-card:nth-child(2) { animation-delay: 0.2s; }
 .expertise-card:nth-child(3) { animation-delay: 0.3s; }
 .expertise-card:nth-child(4) { animation-delay: 0.4s; }
+.expertise-card:nth-child(5) { animation-delay: 0.5s; }
+.expertise-card:nth-child(6) { animation-delay: 0.6s; }
 
 .expertise-card:hover {
     transform: translateY(-8px) scale(1.02);
